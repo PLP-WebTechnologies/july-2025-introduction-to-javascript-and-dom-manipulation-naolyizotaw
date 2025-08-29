@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Fundamentals Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>JavaScript Fundamentals Assignment</h1>
+            <p class="subtitle">Mastering Variables, Functions, Loops, and DOM Manipulation</p>
+        </header>
+
+        <section class="section" id="part1">
+            <h2>Part 1: JavaScript Basics</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>User Input & Conditional Logic</h3>
+                    <div class="input-group">
+                        <label for="userAge">Enter your age:</label>
+                        <input type="number" id="userAge" placeholder="Enter your age">
+                    </div>
+                    <button onclick="checkAge()">Check Eligibility</button>
+                    <p id="ageResult" class="result"></p>
+                </div>
+
+                <div class="card">
+                    <h3>Number Operations</h3>
+                    <div class="input-group">
+                        <label for="numberInput">Enter a number:</label>
+                        <input type="number" id="numberInput" placeholder="Enter a number">
+                    </div>
+                    <button onclick="checkNumber()">Check Number</button>
+                    <p id="numberResult" class="result"></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="part2">
+            <h2>Part 2: JavaScript Functions</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Calculate Rectangle Area</h3>
+                    <div class="input-group">
+                        <label for="width">Width:</label>
+                        <input type="number" id="width" placeholder="Enter width">
+                    </div>
+                    <div class="input-group">
+                        <label for="height">Height:</label>
+                        <input type="number" id="height" placeholder="Enter height">
+                    </div>
+                    <button onclick="calculateArea()">Calculate Area</button>
+                    <p id="areaResult" class="result"></p>
+                </div>
+
+                <div class="card">
+                    <h3>String Formatter</h3>
+                    <div class="input-group">
+                        <label for="textInput">Enter text:</label>
+                        <input type="text" id="textInput" placeholder="Enter text">
+                    </div>
+                    <div class="input-group">
+                        <label for="formatOption">Select format:</label>
+                        <select id="formatOption">
+                            <option value="uppercase">Uppercase</option>
+                            <option value="lowercase">Lowercase</option>
+                            <option value="capitalize">Capitalize Words</option>
+                        </select>
+                    </div>
+                    <button onclick="formatText()">Format Text</button>
+                    <p id="formatResult" class="result"></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="part3">
+            <h2>Part 3: JavaScript Loops</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Multiplication Table</h3>
+                    <div class="input-group">
+                        <label for="multiplier">Enter a number (1-10):</label>
+                        <input type="number" id="multiplier" min="1" max="10" placeholder="Enter number">
+                    </div>
+                    <button onclick="generateTable()">Generate Table</button>
+                    <div id="tableResult" class="result"></div>
+                </div>
+
+                <div class="card">
+                    <h3>Countdown Timer</h3>
+                    <div class="input-group">
+                        <label for="countdownNumber">Enter seconds (1-10):</label>
+                        <input type="number" id="countdownNumber" min="1" max="10" placeholder="Enter seconds">
+                    </div>
+                    <button onclick="startCountdown()">Start Countdown</button>
+                    <div id="countdownResult" class="result"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="part4">
+            <h2>Part 4: DOM Manipulation</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Theme Switcher</h3>
+                    <button onclick="toggleTheme()">Toggle Light/Dark Mode</button>
+                    <p class="result">Current theme: <span id="themeStatus">Dark</span></p>
+                </div>
+
+                <div class="card">
+                    <h3>Dynamic List</h3>
+                    <div class="input-group">
+                        <label for="listItem">Add to list:</label>
+                        <input type="text" id="listItem" placeholder="Enter item">
+                    </div>
+                    <button onclick="addToList()">Add Item</button>
+                    <button onclick="clearList()">Clear List</button>
+                    <ul id="dynamicList"></ul>
+                </div>
+
+                <div class="card">
+                    <h3>Element Visibility Toggle</h3>
+                    <button onclick="toggleElement()">Toggle Secret Message</button>
+                    <p id="secretMessage" class="result hidden">Congratulations! You've found the secret message!</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
